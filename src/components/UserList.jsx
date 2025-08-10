@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import User from './User'
 import axios from 'axios'
-
+import './UserList.css' // Import du fichier CSS
 const UserList = () => {
     //useState qui va hébergé mon tableau (API)
     const [users, setUsers] = useState([])
@@ -15,9 +15,13 @@ const UserList = () => {
     }, []);
     console.log(users)
   return (
-    <div>
-      UserList
-      <User/>
+    <div className="user-list-container">
+      <h1 className="user-list-title">Liste des Utilisateurs</h1>
+      <div className="user-list-grid">
+        {users.map((user) => (
+          <User user={user} key={user.id} className="user-card" />
+        ))}
+      </div>
     </div>
   )
 }

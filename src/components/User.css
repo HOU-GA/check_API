@@ -1,0 +1,68 @@
+/* Conteneur principal de la carte */
+.user-card-wrapper {
+    margin: 15px;
+    transition: transform 0.3s ease;
+  }
+  
+  .user-card-wrapper:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Style de la carte */
+  .user-card {
+    border-radius: 10px !important;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: none !important;
+    transition: all 0.3s ease;
+  }
+  
+  .user-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Style du groupe de liste */
+  .user-list-group {
+    border-radius: 10px !important;
+  }
+  
+  /* Style des items */
+  .user-item {
+    padding: 1rem 1.25rem !important;
+    border-left: none !important;
+    border-right: none !important;
+  }
+  
+  .user-item:first-child {
+    border-top: none !important;
+  }
+  
+  /* Styles spécifiques pour chaque type d'information */
+  .user-name {
+    background-color: #3498db !important;
+    color: white !important;
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+  
+  .user-email {
+    background-color: #f8f9fa !important;
+  }
+  
+  .user-phone {
+    background-color: #e9ecef !important;
+  }
+  
+  .user-company {
+    font-style: italic;
+    color: #6c757d !important;
+  }
+  
+  /* Animation au survol */
+  .user-item {
+    transition: background-color 0.3s ease;
+  }
+  
+  .user-email:hover, .user-phone:hover, .user-company:hover {
+    background-color: #dee2e6 !important;
+  }
